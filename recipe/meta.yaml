@@ -4,14 +4,14 @@
 
 package:
   name: r-propr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: "{{ github }}/archive/refs/tags/{{ version }}.tar.gz"
   sha256: 1ceb9e63cdb13b22f2d041d694ff3949b0580826428744e8a8b096350b8dc9c5
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
